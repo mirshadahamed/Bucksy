@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Backgrounds -->
+    <color name="background_primary">#FFFDF6</color> <!-- Creamy soft background -->
+    <color name="background_secondary">#E8EAF6</color> <!-- Pale indigo for sections -->
+
+    <!-- Accents -->
+    <color name="accent_primary">#6C63FF</color> <!-- Vivid indigo for buttons/cards -->
+    <color name="accent_secondary">#00BFA6</color> <!-- Fresh teal for highlights -->
+
+    <!-- Additional Shades -->
+    <color name="accent_primary_light">#B3B0FF</color> <!-- Light indigo -->
+    <color name="accent_secondary_light">#A8F5EB</color> <!-- Soft teal shade -->
+    <color name="background_secondary_light">#F9F9F9</color> <!-- Neutral highlight -->
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1C1C1E</color> <!-- Strong charcoal for dark text -->
+    <color name="text_secondary">#4A4A4A</color> <!-- Soft gray for subtitles -->
+
+    <!-- Error -->
+    <color name="error_color">#FF4E42</color> <!-- Bright red for alerts -->
+</resources>
